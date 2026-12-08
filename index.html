@@ -1,4 +1,3 @@
-<p>&lt;</p>
 <p>&nbsp;</p>
 <p><img src="WebBanner2026.png" alt="Banner" width="1200" height="300" /></p>
 <h2>URN 7007072</h2>
@@ -13,7 +12,6 @@
   html {
     scroll-behavior: smooth;
   }
-
 
   [id] {
     scroll-margin-top: 80px;
@@ -64,31 +62,30 @@
   </tbody>
 </table>
 
-
 <h2 id="abstract" style="font-family: Calibri, sans-serif; color: #13293D;">Abstract</h2>
-<p style="font-family: Calibri, sans-serif;">abstract text here.</p>
+<p id="Abstract_InText" style="font-family: Calibri, sans-serif;">abstract text here.</p>
 
 <h2 id="introduction" style="font-family: Calibri, sans-serif; color: #13293D;">Introduction</h2>
-<p style="font-family: Calibri, sans-serif;">ntroduction text here.</p>
+<p id="Introduction_InText" style="font-family: Calibri, sans-serif;">ntroduction text here.</p>
 
 <h2 id="rectangular-wings" style="font-family: Calibri, sans-serif; color: #13293D;">Rectangular wings</h2>
-<p style="font-family: Calibri, sans-serif;">rectangular wings content here.</p>
+<p id="Rectangular_InText" style="font-family: Calibri, sans-serif;">rectangular wings content here.</p>
 
 <h2 id="elliptical-wings" style="font-family: Calibri, sans-serif; color: #13293D;">Elliptical wings</h2>
-<p style="font-family: Calibri, sans-serif;"> elliptical wings content here.</p>
+<p id="Elliptical_InText" style="font-family: Calibri, sans-serif;"> elliptical wings content here.</p>
 
 <h2 id="swept-wings" style="font-family: Calibri, sans-serif; color: #13293D;">Swept wings</h2>
-<p style="font-family: Calibri, sans-serif;"> swept wings content here.</p>
+<p id="Swept_InText" style="font-family: Calibri, sans-serif;"> swept wings content here.</p>
 
 <h2 id="delta-wings" style="font-family: Calibri, sans-serif; color: #13293D;">Delta wings</h2>
-<p style="font-family: Calibri, sans-serif;"> delta wings content here.</p>
+<p id="Delta_InText" style="font-family: Calibri, sans-serif;"> delta wings content here.</p>
 
 <h2 id="analysis-and-discussion" style="font-family: Calibri, sans-serif; color: #13293D;">Analysis and discussion</h2>
-<p style="font-family: Calibri, sans-serif;">analysis and discussion content here.</p>
+<p id="Analysis_InText" style="font-family: Calibri, sans-serif;">analysis and discussion content here.</p>
 
 <h2 id="references" style="font-family: Calibri, sans-serif; color: #13293D;">References</h2>
-<p style="font-family: Calibri, sans-serif;">references here.</p>
-      
+<p id="References_InText" style="font-family: Calibri, sans-serif;">references here.</p>
+
 <!-- //////////////////////////////////////////////////////////////////////////////// -->
 <!-- ////////////////////////////// Adding last update ////////////////////////////// -->
 <!-- //////////////////////////////////////////////////////////////////////////////// -->
@@ -154,11 +151,14 @@
   }
   // Function to calculate and display total word count from selected sections
   function displayTotalWordCount() {
-    // Calculate word count for each section and accumulate the total
-    const IntroductionCount = displayWordCount("Introduction_InText");
-    const AnalysisCount = displayWordCount("Analysis_InText");
-    // Calculate the sum of all selected sections
-    const totalWordCount = IntroductionCount + AnalysisCount;
+    const totalWordCount =
+      displayWordCount("Introduction_InText") +
+      displayWordCount("Rectangular_InText") +
+      displayWordCount("Elliptical_InText") +
+      displayWordCount("Swept_InText") +
+      displayWordCount("Delta_InText") +
+      displayWordCount("Analysis_InText");
+
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
