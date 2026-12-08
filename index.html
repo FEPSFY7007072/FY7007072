@@ -139,34 +139,42 @@
 <!-- //////////////////////////////////////////////////////////////////////////////// -->
 <!-- ////////////////////////////// Word count function ////////////////////////////// -->
 <!-- //////////////////////////////////////////////////////////////////////////////// -->
-<!-- Placeholder for total word count -->
-<p id="totalWordCount"></p>
+<p id="totalWordCount">Word count pending...</p>
 <hr>
 <script>
-  // Function to calculate word count for a specified section
-  function displayWordCount(sectionId) {
-    const el = document.getElementById(sectionId);
+  function countSectionWords(id) {
+    const el = document.getElementById(id);
     if (!el) return 0;
-    const text = el.textContent.trim();
-    if (!text) return 0;
-    return text.split(/\s+/).length;
+    const cleaned = el.textContent.replace(/\s+/g, " ").trim();
+    return cleaned ? cleaned.split(" ").length : 0;
   }
 
-  // Function to calculate and display total word count from selected sections
-  function displayTotalWordCount() {
-    const totalWordCount =
-      displayWordCount("Introduction_InText") +
-      displayWordCount("Rectangular_InText") +
-      displayWordCount("Elliptical_InText") +
-      displayWordCount("Swept_InText") +
-      displayWordCount("Delta_InText") +
-      displayWordCount("Analysis_InText");
+  function updateTotalWordCount() {
+    const ids = [
+      "Introduction_InText",
+      "Rectangular_InText",
+      "Elliptical_InText",
+      "Swept_InText",
+      "Delta_InText",
+      "Analysis_InText"
+    ];
 
-    document.getElementById("totalWordCount").textContent = `Total word count: ${totalWordCount}`;
+    let total = 0;
+    for (const id of ids) {
+      total += countSectionWords(id);
+    }
+
+    const out = document.getElementById("totalWordCount");
+    if (out) {
+      out.textContent = "Total word count: " + total;
+    }
   }
 
-  displayTotalWordCount();
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", updateTotalWordCount);
+  } else {
+    updateTotalWordCount();
+  }
 </script>
-</body>
   displayTotalWordCount();
 </script>
