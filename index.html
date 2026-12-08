@@ -143,16 +143,14 @@
 <p id="totalWordCount"></p>
 <hr>
 <script>
-  // Function to calculate and display word count for a specified section
+  // Function to calculate word count for a specified section
   function displayWordCount(sectionId, outputId) {
-    // Get the text content from the specified section
-    const text = document.getElementById(sectionId).textContent;
-    // Split text into words based on spaces and filter out any empty strings
-    const wordArray = text.trim().split(/\s+/);
-    // Count the words
-    const wordCount = wordArray.length;
-    // Return the word count for summing purposes
-    return wordCount;
+    const el = document.getElementById(sectionId);
+    if (!el) return 0;
+    const text = el.textContent.trim();
+    if (!text) return 0;
+    const wordArray = text.split(/\s+/);
+    return wordArray.length;
   }
   // Function to calculate and display total word count from selected sections
   function displayTotalWordCount() {
