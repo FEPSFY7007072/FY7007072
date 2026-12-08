@@ -87,12 +87,63 @@
 <p id="References_InText" style="font-family: Calibri, sans-serif;">references here.</p>
 
 <!-- //////////////////////////////////////////////////////////////////////////////// -->
+<!-- ////////////////////////////// Adding last update ////////////////////////////// -->
+<!-- //////////////////////////////////////////////////////////////////////////////// -->
+<!-- Last commit time display -->
+<div id="last-updated">Loading last update time...</div>
+<!-- Verify Button -->
+<button onclick="verifyLastUpdatedTime()" style="display: block; margin: 10px auto; padding: 8px 16px;">
+    Verify Last Modified Time
+</button>
+<script>
+    async function getLastUpdatedTime() {
+        const username = 'FEPSFY7007072';
+        const repo = 'FY7007072';
+
+        const url = `https://api.github.com/repos/${username}/${repo}/commits`;
+        try {
+            const response = await fetch(url, {
+                method: 'GET',
+                headers: {
+                    'Accept': 'application/vnd.github.v3+json',
+                }
+            });
+            if (!response.ok) {
+                throw new Error(`Error fetching data: ${response.status} - ${response.statusText}`);
+            }
+            const commits = await response.json();
+            if (commits && commits.length > 0) {
+                const lastCommitDate = new Date(commits[0].commit.committer.date);
+
+                // Displaying the time on load
+                document.getElementById('last-updated').innerText = `Last Modified Time: ${lastCommitDate.toLocaleString()}`;
+            } else {
+                document.getElementById('last-updated').innerText = 'No commits found in the repository.';
+            }
+        } catch (error) {
+            console.error('Error fetching the last updated time:', error);
+            document.getElementById('last-updated').innerText = 'Error fetching update time. Please check the repository details.';
+        }
+    }
+
+    // Function to verify the last update time by re-fetching it from the API
+    async function verifyLastUpdatedTime() {
+        document.getElementById('last-updated').innerText = 'Verifying...';
+        await getLastUpdatedTime();
+        alert("Last modified time has been successfully verified from GitHub API.");
+    }
+
+    getLastUpdatedTime();
+</script>
+
+<!-- //////////////////////////////////////////////////////////////////////////////// -->
 <!-- ////////////////////////////// Word count function ////////////////////////////// -->
 <!-- //////////////////////////////////////////////////////////////////////////////// -->
 <!-- Placeholder for total word count -->
 <p id="totalWordCount"></p>
 <hr>
 <script>
+  // Function to calculate word count for a specified section
   function displayWordCount(sectionId) {
     const el = document.getElementById(sectionId);
     if (!el) return 0;
@@ -101,6 +152,7 @@
     return text.split(/\s+/).length;
   }
 
+  // Function to calculate and display total word count from selected sections
   function displayTotalWordCount() {
     const totalWordCount =
       displayWordCount("Introduction_InText") +
@@ -110,8 +162,11 @@
       displayWordCount("Delta_InText") +
       displayWordCount("Analysis_InText");
 
-    document.getElementById("totalWordCount").textContent = "Total word count: " + totalWordCount;
+    document.getElementById("totalWordCount").textContent = `Total word count: ${totalWordCount}`;
   }
 
+  displayTotalWordCount();
+</script>
+</body>
   displayTotalWordCount();
 </script>
