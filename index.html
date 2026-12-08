@@ -1,76 +1,55 @@
-<!DOCTYPE html>
-<html>
-  <head>
-    <title>Conference paper</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <style>
-      table {
-        font-family: arial, sans-serif;
-        border-collapse: collapse;
-        width: 30%;
-      }
-      td, th {
-        border: 1px solid #dddddd;
-        text-align: left;
-        padding: 8px;
-      }
-      tr:nth-child(even) {
-        background-color: #dddddd;
-      }
-      p.ex1 {
-        margin-left: 250px;
-      }
-    </style>
-    <style>
-      .mySlides {display:none}
-    </style>
-    <script src="https://www.gstatic.com/charts/loader.js"></script>
-  </head>
-
-  <body style="background-color:#FFFFFF;margin-left:50px;">
-    <img src="WebBanner2026.png" alt="Banner" width="1200" height="300">
-    <h2>URN 7007072</h2>
-    <hr>
-
-    <h2 style="font-family: calibri;"><b>Conference Paper: Bridge Deck repairs</b></h2>
-    <hr>
-
-    <p class="ex1">
-      <table>
-        <tr>
-          <th><h3>Table of contents</h3></th>
-        </tr>
-        <tr>
-          <td><a href="#Abstract">Abstract</a></td>
-        </tr>
-        <tr>
-          <td><a href="#Introduction">Introduction</a></td>
-        </tr>
-        <tr>
-          <td><a href="#Analysis_and_discussion">Analysis and discussion</a></td>
-        </tr>
-        <tr>
-          <td><a href="#References">References</a></td>
-        </tr>
-      </table>
-    </p>
-    <hr>
-
-    <h3 id="Abstract">Abstract</h3>
-    <p class="ex1">
-      <pre>
-This paper presents a novel adaptive active learning strategy. The most accurate classification model from a heterogeneous
+<p>&lt;</p>
+<p>&nbsp;</p>
+<p><img src="WebBanner2026.png" alt="Banner" width="1200" height="300" /></p>
+<h2>URN 7007072</h2>
+<hr />
+<h2 style="font-family: calibri;"><strong>Conference Paper:&nbsp;</strong></h2>
+<h1 style="font-family: calibri; text-align: left;">How Wing Planform Shapes Aerodynamic Performance and Aircraft Design: Comparing Rectangular, Elliptical, Swept, and Delta Wings</h1>
+<hr />
+<table style="width: 538.667px; border-color: #D8E0E5; background-color: #f4f6f8;">
+<tbody>
+<tr>
+<th style="width: 530.667px;">
+<h3>Table of contents</h3>
+</th>
+</tr>
+<tr>
+<td style="width: 530.667px;"><a href="#Abstract">Abstract</a></td>
+</tr>
+<tr>
+<td style="width: 530.667px;"><a href="#Introduction">Introduction</a></td>
+</tr>
+<tr>
+<td style="width: 530.667px;"><a href="#Rectangular wings">Rectangular wings</a></td>
+</tr>
+<tr>
+<td style="width: 530.667px;"><a href="#Elliptical wings">Elliptical wings</a></td>
+</tr>
+<tr>
+<td style="width: 530.667px;"><a href="#Swept wings">Swept wings</a></td>
+</tr>
+<tr>
+<td style="width: 530.667px;"><a href="#Delta wings">Delta wings</a></td>
+</tr>
+<tr>
+<td style="width: 530.667px;"><a href="#Analysis_and_discussion">Analysis and discussion</a></td>
+</tr>
+<tr>
+<td style="width: 530.667px;"><a href="#References">References</a></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="Abstract">Abstract</h3>
+<pre>This paper presents a novel adaptive active learning strategy. The most accurate classification model from a heterogeneous
 classifier pool is selected at each learning epoch. Our goal is to achieve greater incremental improvement in accuracy, compared
 to using a single type of classification model throughout the process. The strategy is evaluated on benchmark data sets.
 We further consider an application to texture classification problems in sonar mosaic imagery and compare it with non-adaptive
 active learning and traditional machine learning approaches. Our results show that...We conclude that...
       </pre>
-    </p>
-    <hr>
-
-    <h3 id="Introduction">Introduction</h3>
-    <pre id="Introduction_InText">
-Active Learning (Angluin, 1988, Cohn et al., 1994) is a paradigm where a concept is learnt by an intelligent machine through the
+<hr />
+<h3 id="Introduction">Introduction</h3>
+<pre>Active Learning (Angluin, 1988, Cohn et al., 1994) is a paradigm where a concept is learnt by an intelligent machine through the
 interaction of an oracle with the machine system, over a sequence of learning epochs. A distinctive component in an active system
 is the querying strategy, used to sample candidate training instances from a pool and evaluate them for informativeness,
 i.e., their potential to improve the classification model. Various strategies have been proposed including; Query by Committee (Seung et al., 1992),
@@ -79,59 +58,30 @@ Irrespective of how the most informative pattern instances are chosen at each ep
 knowledge of the class labels. After adding the newly labeled instances to the current training set, a revised model is subsequently induced.
 A goal of this process is to achieve an efficient, incremental advancement of learning at each epoch. The process is continued until some stopping criterion has been met,
 such as reaching a stage where information from the selected instances is contrary to the model, causing the classifier confidence to drop, as in Vlachos (2008).
-    </pre>
-    <hr>
-
-    <h3 id="Analysis_and_discussion">Analysis and discussion</h3>
-    <p id="Analysis_InText">
-      Bridge deck repair durability is the subject of much recent research such as in
-      <a href="https://www.icevirtuallibrary.com/doi/full/10.1680/jbren.21.00034">Toshihiko et al (2023).</a>
-    </p>
-
-    <p>Table 1: Data on cost and lifespan of bridge repairs[cite: 32]</p>
-    <table>
-      <tr>
-        <th>£ Cost of repairs[cite: 32, 33]</th>
-        <th>Lifespan of repairs (years)[cite: 32, 33]</th>
-      </tr>
-      <tr>
-        <td>0.7 m[cite: 32, 33]</td>
-        <td>2[cite: 32, 33]</td>
-      </tr>
-      <tr>
-        <td>3.3 m[cite: 32, 33]</td>
-        <td>4[cite: 32, 33]</td>
-      </tr>
-      <tr>
-        <td>2.6 m[cite: 32, 33]</td>
-        <td>5[cite: 32, 33]</td>
-      </tr>
-      <tr>
-        <td>17.4 m[cite: 32, 33]</td>
-        <td>7[cite: 32, 33]</td>
-      </tr>
-      <tr>
-        <td>8.8 m[cite: 32, 33]</td>
-        <td>9[cite: 32, 33]</td>
-      </tr>
-    </table>
-
-    <p>
-      Formatting some equations using MathML[cite: 32]
-      <math xmlns="https://www.w3.org/1998/Math/MathML">
-        <mrow>
-          <msup><mi>x</mi><mn>2</mn></msup>
-          <mo>+</mo><mi>4</mi><mo>&InvisibleTimes;</mo><mi>x</mi>
-          <mo>=</mo>
-          <mi>0</mi>
-        </mrow>
-      </math>
-    </p>
-
-    <h3 id="References">References</h3>
-    <p>
-      <pre>
-Angluin, D (1988), Queries and concept learning. Machine learning 2, (4), 319-342.[cite: 34]
+    <br /><br /></pre>
+<h3 id="References">Rectangular wings&nbsp;</h3>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<h3 id="References">Elliptical wings</h3>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<h3 id="References">Swept wings</h3>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<h3 id="References">Delta wings</h3>
+<hr />
+<h3 id="Analysis_and_discussion">Analysis and discussion</h3>
+<p id="Analysis_InText">Bridge deck repair durability is the subject of much recent research such as in <a href="https://www.icevirtuallibrary.com/doi/full/10.1680/jbren.21.00034">Toshihiko et al (2023).</a></p>
+<p>Table 1: Data on cost and lifespan of bridge repairs[cite: 32]</p>
+<p>&nbsp;</p>
+<h3 id="References">References</h3>
+<pre>Angluin, D (1988), Queries and concept learning. Machine learning 2, (4), 319-342.[cite: 34]
 
 Brinker, K (2003), Incorporating Diversity in Active Learning with Support Vector Machines,[cite: 34]
 Proceedings of the Twentieth International Conference on Machine Learning (ICML-2003).[cite: 34]
@@ -145,182 +95,15 @@ In: Geoscience and Remote Sensing Symposium, 2009 IEEE International, IGARSS 200
 Campbell, C, Cristianini, N and Smola, A (2000), Query learning with large margin classifiers.[cite: 34]
 In: Proc. 17th Internat. Conf.on Machine Learning. Morgan Kaufman, Stanford, CA, 111-118.[cite: 34]
       </pre>
-    </p>
-
-    <button id="colorButton">Click me to change colour</button>
-    <script>
-      (function () {
-        var button = document.getElementById("colorButton");
-        function changeColor() {
-          var randomColor = "#" + Math.floor(Math.random()*16777215).toString(16);
-          button.style.backgroundColor = randomColor;
-        }
-        button.addEventListener("click", changeColor);
-      })();
-    </script>
-
-    <input type="text" id="textInput" placeholder="Enter text">
-    <button id="alertButton">Show Alert</button>
-
-    <script>
-      (function () {
-        var input = document.getElementById("textInput");
-        var button = document.getElementById("alertButton");
-        function showAlert() {
-          var inputText = input.value;
-          alert("You entered: " + inputText);
-        }
-        button.addEventListener("click", showAlert);
-      })();
-    </script>
-
-    <button id="generateButton">Generate Random Number</button>
-    <p id="randomNumber"></p>
-
-    <script>
-      (function () {
-        var button = document.getElementById("generateButton");
-        var paragraph = document.getElementById("randomNumber");
-        function generateRandomNumber() {
-          var randomNumber = Math.floor(Math.random() * 10) + 1;
-          paragraph.textContent = "Random Number: " + randomNumber;
-        }
-        button.addEventListener("click", generateRandomNumber);
-      })();
-    </script>
-
-    <hr>
-
-    <div id="chart_div"></div>
-    <div id="scatter_div"></div>
-    <div id="bar_div" style="width: 600px; height: 400px;"></div>
-
-    <script type="text/javascript">
-      google.charts.load('current', {'packages' : ['corechart'] });
-      google.charts.setOnLoadCallback(drawChart);
-      google.charts.setOnLoadCallback(drawScatterChart);
-      google.charts.setOnLoadCallback(drawBarChart);
-
-      function drawChart() {
-        var data = google.visualization.arrayToDataTable([
-          ['Task', 'Hour per Day'],
-          ['Work', 8],
-          ['Sleep', 8],
-          ['Eat', 2],
-          ['Study', 4],
-          ['Exercise', 2],
-        ]);
-        var options = { title: 'My Daily Activities' };
-        var chart = new google.visualization.PieChart(document.getElementById('chart_div'));
-        chart.draw(data, options);
-      }
-
-      function drawScatterChart() {
-        var data = new google.visualization.DataTable();
-        data.addColumn('number', 'Age');
-        data.addColumn('number', 'Salary');
-        data.addRows([
-          [25, 40000],
-          [30, 50000],
-          [35, 60000],
-          [40, 75000],
-          [50, 90000]
-        ]);
-        var options = {
-          title: 'Age vs. Salary',
-          hAxis: { title: 'Age' }, 
-          vAxis: { title: 'Salary' }
-        };
-        var chart = new google.visualization.ScatterChart(document.getElementById('scatter_div'));
-        chart.draw(data, options);
-      }
-
-      function drawBarChart() {
-        var data = new google.visualization.DataTable();
-        data.addColumn('string', 'City');
-        data.addColumn('number', 'Population');
-        data.addRows([
-          ['London', 9648000],
-          ['Birmingham', 1153900],
-          ['Edinburgh', 554000]
-        ]);
-        var options = {
-          title: 'City Populations (Bar Chart)',
-          hAxis: { title: 'Population' },
-          vAxis: { title: 'City' },
-          bars: 'vertical',
-          colors: ['#3366cc'],
-          legend: 'none'
-        };
-        var chart = new google.visualization.BarChart(document.getElementById('bar_div'));
-        chart.draw(data, options);
-      }
-    </script>
-    <hr>
-
-    <div id="last-updated">Loading last update time...</div>
-    <button onclick="verifyLastUpdatedTime()" style="display: block; margin: 10px auto; padding: 8px 16px;">
-      Verify Last Modified Time
-    </button>
-
-    <script>
-      async function getLastUpdatedTime() {
-        const username = 'FEPSFY7007072';
-        const repo = 'FY7007072';
-        const url = `https://api.github.com/repos/${username}/${repo}/commits`;
-
-        try {
-          const response = await fetch(url, {
-            method: 'GET',
-            headers: {
-              'Accept': 'application/vnd.github.v3+json',
-            }
-          });
-
-          if (!response.ok) {
-            throw new Error(`Error fetching data: ${response.status} - ${response.statusText}`);
-          }
-
-          const commits = await response.json();
-          if (commits && commits.length > 0) {
-            const lastCommitDate = new Date(commits[0].commit.committer.date);
-            document.getElementById('last-updated').innerText = `Last Modified Time: ${lastCommitDate.toLocaleString()}`;
-          } else {
-            document.getElementById('last-updated').innerText = 'No commits found in the repository.';
-          }
-        } catch (error) {
-          console.error('Error fetching the last updated time:', error);
-          document.getElementById('last-updated').innerText = 'Error fetching update time. Please check the repository details.';
-        }
-      }
-
-      async function verifyLastUpdatedTime() {
-        document.getElementById('last-updated').innerText = 'Verifying...';
-        await getLastUpdatedTime();
-        alert("Last modified time has been successfully verified from GitHub API.");
-      }
-
-      window.addEventListener('load', getLastUpdatedTime);
-    </script>
-
-    <p id="totalWordCount"></p>
-    <hr>
-
-    <script>
-      function displayWordCount(sectionId) {
-        const text = document.getElementById(sectionId).textContent;
-        const wordArray = text.trim().split(/\s+/);
-        return wordArray.length;
-      }
-
-      function displayTotalWordCount() {
-        const IntroductionCount = displayWordCount("Introduction_InText");
-        const AnalysisCount = displayWordCount("Analysis_InText");
-        const totalWordCount = IntroductionCount + AnalysisCount;
-        document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
-      }
-
-      window.addEventListener('load', displayTotalWordCount);
-    </script>
-  </body>
-</html>
+<p id="randomNumber">&nbsp;</p>
+<hr />
+<div id="chart_div">&nbsp;</div>
+<div id="scatter_div">&nbsp;
+<h3 id="References">&nbsp;</h3>
+</div>
+<div id="bar_div" style="width: 600px; height: 400px;">&nbsp;</div>
+<hr />
+<div id="last-updated">Loading last update time...</div>
+<p><button style="display: block; margin: 10px auto; padding: 8px 16px;"> Verify Last Modified Time </button></p>
+<p id="totalWordCount">&nbsp;</p>
+<hr />
