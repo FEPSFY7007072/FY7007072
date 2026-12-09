@@ -140,7 +140,8 @@
 <!-- //////////////////////////////////////////////////////////////////////////////// -->
 <!-- ////////////////////////////// Word count function ////////////////////////////// -->
 <!-- //////////////////////////////////////////////////////////////////////////////// -->
-<p id="totalWordCount">Word count pending...</p>
+<p id="abstractWordCount">Abstract word count pending...</p>
+<p id="totalWordCount">Main body word count pending...</p>
 <hr>
 <script>
   function countSectionWords(id) {
@@ -150,8 +151,16 @@
     return cleaned ? cleaned.split(" ").length : 0;
   }
 
-  function updateTotalWordCount() {
-    const ids = [
+  function updateWordCounts() {
+    // 1. Abstract word count
+    const abstractCount = countSectionWords("Abstract_InText");
+    const abstractOut = document.getElementById("abstractWordCount");
+    if (abstractOut) {
+      abstractOut.textContent = "Abstract word count: " + abstractCount;
+    }
+
+    // 2. Main essay word count
+    const bodyIds = [
       "Introduction_InText",
       "Rectangular_InText",
       "Elliptical_InText",
@@ -160,21 +169,20 @@
       "Analysis_InText"
     ];
 
-    let total = 0;
-    for (const id of ids) {
-      total += countSectionWords(id);
+    let bodyTotal = 0;
+    for (const id of bodyIds) {
+      bodyTotal += countSectionWords(id);
     }
 
-    const out = document.getElementById("totalWordCount");
-    if (out) {
-      out.textContent = "Total word count: " + total;
+    const totalOut = document.getElementById("totalWordCount");
+    if (totalOut) {
+      totalOut.textContent = "Main body word count: " + bodyTotal;
     }
   }
 
   if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", updateTotalWordCount);
+    document.addEventListener("DOMContentLoaded", updateWordCounts);
   } else {
-    updateTotalWordCount();
+    updateWordCounts();
   }
-</script>
 </script>
